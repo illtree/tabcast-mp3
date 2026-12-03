@@ -1,0 +1,1 @@
+{"name":"MP3recorder","description":"Manifest V3 Chrome 扩展程序工作台：构建支持一键录制标签页音视频并实时编码导出 MP3 的浏览器扩展，并提供在线编码测试与源码打包下载。","requestFramePermissions":[],"majorCapabilities":["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]}
